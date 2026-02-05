@@ -1,0 +1,83 @@
+body{
+  margin:0;
+  font-family:Segoe UI,sans-serif;
+  background:linear-gradient(120deg,#3a0f1c,#7b1128,#b1123a);
+  color:#ffeef3;
+  overflow:hidden;
+}
+
+.screen{
+  width:100vw;
+  height:100vh;
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px;
+}
+
+.active{display:flex;}
+
+.card{
+  background:rgba(255,255,255,0.95);
+  color:#5a0a1f;
+  padding:40px;
+  border-radius:28px;
+  max-width:620px;
+  box-shadow:0 15px 35px rgba(255,50,90,0.5);
+}
+
+button{
+  padding:14px 32px;
+  border:none;
+  border-radius:28px;
+  font-size:17px;
+  cursor:pointer;
+  background:linear-gradient(45deg,#ff2e63,#ff5f7e);
+  color:white;
+  box-shadow:0 8px 18px rgba(255,0,70,0.5);
+  margin-top:20px;
+}
+
+button:hover{transform:scale(1.05);}
+
+.rose{
+  font-size:110px;
+  animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+  50%{transform:translateY(-15px);}
+}
+
+.rose-fall{
+  position:absolute;
+  top:-30px;
+  font-size:22px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh);}
+}
+
+.heart{
+  position:absolute;
+  font-size:16px;
+  animation:up 3s linear;
+}
+
+@keyframes up{
+  to{transform:translateY(-150px);opacity:0;}
+}
+
+p{
+  font-size:20px;
+  line-height:1.7;
+  max-width:620px;
+}
+
+h1{
+  letter-spacing:0.5px;
+}
